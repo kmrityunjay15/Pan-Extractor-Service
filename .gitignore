@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+
+# Env
+.env
+
+# Logs
+logs/
+*.log
+
+# Temp
+tmp/
+
+# Coverage
+coverage/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local processor — runtime I/O
+# input/ folder is tracked; test-pans.zip is committed as a demo.
+# All other ZIPs and the processed/ subfolder are gitignored.
+input/*.zip
+!input/test-pans.zip
+input/processed/
+# output/ folder is tracked (for .gitkeep); generated content is not
+output/*/
+output/results.json
